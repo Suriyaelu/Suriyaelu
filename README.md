@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**Suriyaelu/Suriyaelu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Suriya 👋
 
-Here are some ideas to get you started:
+## ☁️ Aspiring Cloud Security Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a postgraduate student and aspiring Cloud Security professional interested in protecting cloud infrastructure and learning AWS security.
+
+### 🎯 Career Goal
+To become a Cloud Security Professional and build my career in cloud security.
+
+### 🛡️ Skills I'm Learning
+- AWS Cloud
+- IAM & Access Management
+- Cloud Security Fundamentals
+- Linux
+- Networking
+- Cybersecurity Fundamentals
+- Cloud Monitoring & Logging
+
+### 🧰 Tools & Services
+- AWS IAM
+- Amazon S3
+- Amazon EC2
+- Amazon VPC
+- AWS CloudTrail
+- Amazon CloudWatch
+- AWS SNS
+- GitHub
+
+### 📂 Projects
+- AWS Cloud Security Monitoring Project
+- AWS EC2 Web Server Lab
+
+### 📚 Currently Learning
+- AWS Security
+- Cloud Infrastructure
+- Security Monitoring
+- Git & GitHub
+
+### 📫 Connect with me
+- GitHub: (Your GitHub profile link)
+- LinkedIn: (Add your LinkedIn link when ready)
+
+---
+*Learning every day and building my career in Cloud Security ☁️*
