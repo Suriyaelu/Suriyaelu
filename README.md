@@ -38,8 +38,8 @@ To become a Cloud Security Professional and build my career in cloud security.
 - Git & GitHub
 
 ### 📫 Connect with me
-- GitHub: (Your GitHub profile link)
-- LinkedIn: (Add your LinkedIn link when ready)
+- GitHub: (https://github.com/Suriyaelu)
+- LinkedIn: (???)
 
 ---
 *Learning every day and building my career in Cloud Security ☁️*
